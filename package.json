@@ -1,0 +1,1 @@
+{"name":"giwa-pump","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite","build":"tsc --noEmit && vite build","preview":"vite preview"},"dependencies":{"@ammora-protocol/sdk":"0.4.4","viem":"2.55.18"},"devDependencies":{"@types/node":"24.10.1","typescript":"7.1.2","vite":"8.4.6"}}
